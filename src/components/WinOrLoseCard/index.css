@@ -1,0 +1,70 @@
+.win-or-lose-card {
+  background-color: #ffffff33;
+  border: 2px solid #ffffff4d;
+  border-radius: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  width: 80%;
+  max-width: 800px;
+}
+
+.details-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.game-status {
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.score-label {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.score-value {
+  color: #6a11cb;
+  font-size: 48px;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.play-again-btn {
+  background-color: #ffb800;
+  color: #333333;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 12px;
+  width: 150px;
+}
+
+.win-lose-image {
+  height: 250px;
+  width: 250px;
+}
+
+@media screen and (max-width: 767px) {
+  .win-or-lose-card {
+    flex-direction: column-reverse;
+    padding: 24px;
+    align-items: center;
+  }
+  .details-section {
+    align-items: center;
+    text-align: center;
+    margin-top: 24px;
+  }
+}
