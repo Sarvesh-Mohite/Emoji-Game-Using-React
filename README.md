@@ -1,3 +1,49 @@
+---
+
+# Emoji Game 🎮
+
+A fun, memory-based interactive game built with **React JS**. The challenge is to click on all 12 unique emojis without clicking the same one twice. With every click, the deck shuffles, testing your memory and focus!
+
+## ✨ Features
+* **Dynamic Shuffling:** Uses a custom shuffle logic to rearrange emojis after every click.
+* **Real-time Scoring:** Tracks your current score and updates your "Top Score" across multiple rounds.
+* **Win/Loss Logic:** Automatically detects if you've reached the maximum score (12/12) or clicked a duplicate.
+* **Responsive Design:** Fully optimized for mobile, tablet, and desktop views.
+* **State Management:** Built using React Class Components and stateful logic.
+
+## 🛠️ Tech Stack
+* **Frontend:** React.js
+* **Styling:** CSS3 (Flexbox, CSS Transitions)
+* **Assets:** CCBP (NxtWave) curated emoji set
+
+## 📖 How to Play
+1.  Click on any emoji to start the game.
+2.  After each click, the emojis will shuffle their positions.
+3.  **The Goal:** Click all 12 emojis exactly once.
+4.  **The Catch:** If you click the same emoji twice, the game ends!
+5.  Try to beat your own Top Score!
+
+## 🔧 Installation and Setup
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/your-username/emoji-game.git
+    ```
+2.  **Navigate to the project folder:**
+    ```bash
+    cd emoji-game
+    ```
+3.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+4.  **Start the development server:**
+    ```bash
+    npm start
+    ```
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
