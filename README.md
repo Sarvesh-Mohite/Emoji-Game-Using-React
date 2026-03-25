@@ -29,7 +29,7 @@ A fun, memory-based interactive game built with **React JS**. The challenge is t
     ```
 2.  **Navigate to the project folder:**
     ```bash
-    cd emoji-game
+    cd emoji-game-rjs
     ```
 3.  **Install dependencies:**
     ```bash
