@@ -1,5 +1,3 @@
----
-
 # Emoji Game 🎮
 
 A fun, memory-based interactive game built with **React JS**. The challenge is to click on all 12 unique emojis without clicking the same one twice. With every click, the deck shuffles, testing your memory and focus!
@@ -41,8 +39,6 @@ A fun, memory-based interactive game built with **React JS**. The challenge is t
     ```bash
     npm start
     ```
-
----
 
 # Getting Started with Create React App
 
