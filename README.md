@@ -25,7 +25,7 @@ A fun, memory-based interactive game built with **React JS**. The challenge is t
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/emoji-game.git
+    git clone https://github.com/Sarvesh-Mohite/Emoji-Game-Using-React.git
     ```
 2.  **Navigate to the project folder:**
     ```bash
